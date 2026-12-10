@@ -37,3 +37,7 @@ The measured gain is for the complete recompiled inference path. The experiment 
 - [Raw stock logs](evidence/stock) and [raw optimized logs](evidence/optimized)
 - [Redistribution and licensing](REDISTRIBUTION.md)
 - [Verify the saved evidence offline](verify.py)
+
+## License
+
+The [MIT License](LICENSE) covers original code and documentation owned by TrapLab. Third-party models, weights, SDKs, runtime libraries, datasets, and vendor-derived materials are excluded from the grant. Applicable upstream terms and notices continue to govern those materials. See [REDISTRIBUTION.md](REDISTRIBUTION.md) for details.

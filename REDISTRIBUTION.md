@@ -1,5 +1,9 @@
 # Redistribution and publication
 
+## Scope of the MIT license
+
+The root [MIT License](LICENSE) grants rights only to original TrapLab-A733 code and documentation owned by TrapLab. It excludes all third-party models, weights, Model Zoo artifacts, SDKs, runtime libraries, datasets and dataset-derived tensors, and vendor-derived materials. Vendor-derived materials include vendor-generated configurations and compiler output reproduced in the evidence. Inclusion in this repository or its release archives does not extend the MIT grant to those materials. Preserve all applicable upstream copyright notices, attribution, license terms, and redistribution conditions.
+
 This package contains TrapLab documentation, benchmark source, hashes, logs, and numeric detection results. The model binaries, source ONNX, vendor SDK container, runtime libraries, source images and image-derived RGB tensors are external assets. The archive provides acquisition references or artifact identifiers and fixture regeneration scripts.
 
 | Asset | Publication requirement |
@@ -8,7 +12,7 @@ This package contains TrapLab documentation, benchmark source, hashes, logs, and
 | Ultralytics YOLOv5 lineage | The current upstream YOLOv5 repository publishes AGPL-3.0 and lists an Enterprise licensing route. Upstream documents that historical releases had different terms. Identify the checkpoint and revision used in this exact vendor ONNX before deciding which terms apply. If redistributing covered material, preserve copyright and license notices, identify modifications, and meet applicable corresponding-source and other obligations, or obtain the required alternative license or permission. |
 | ACUITY, Vivante SDK and VIPLite SDK/runtime | Acquire them through the vendor and review the terms for the exact release, particularly SDK components, headers, generated output and runtime libraries, before redistribution. The container tag and runtime hashes are identifiers rather than a grant of rights. |
 | Fixture images, calibration data and derived RGB tensors | Obtain source data through the applicable provider terms. Cityscapes restricts third-party distribution of images and reconstructible derivatives. ImageNet access terms and individual image rights also apply. Check each COCO or demo image's terms before redistribution. A shifted RGB tensor contains image pixels. Retain the existing hash-only fixture manifests unless rights for the underlying assets are established. |
-| TrapLab-authored code and documentation | Apply the project's existing license if its scope and compatibility have been confirmed, or have the project rights holder choose the release license and supply the applicable notices. Review any borrowed code or vendor-derived material separately. This package assigns no new license. Public GitHub visibility alone does not grant an open-source license. |
+| TrapLab-authored code and documentation | The [MIT License](LICENSE) applies to original material that TrapLab owns. Retain the MIT copyright and permission notices as required. Third-party and vendor-derived material keeps its original terms. |
 
 The exact origin license for the vendor checkpoint, NBG exports and proprietary SDK was not established by the available archive and logs. Preserve [`hashes.json`](hashes.json) and the source/fixture manifests so subsequent rights review can identify the correct files. The candidate archive keeps the third-party binaries and pixel data outside the distribution.
 
