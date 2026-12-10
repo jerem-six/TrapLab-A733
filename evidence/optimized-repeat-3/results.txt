@@ -1,0 +1,10 @@
+VIPLite driver software version 2.0.3.2-AW-2024-08-30
+planar_input=1
+head stride=8 format=2 scale=0.110443 zero=197 layout=0
+head stride=16 format=2 scale=0.101202 zero=178 layout=0
+head stride=32 format=2 scale=0.0945976 zero=177 layout=0
+progress frames=304 wall_ms=5006.64
+progress frames=608 wall_ms=10007.1
+progress frames=911 wall_ms=15004.7
+progress frames=1214 wall_ms=20007
+batch_size=1 dispatches=1500 frames=1500 FPS=60.64380168 wall_ms=24734.59708 batch_avg_ms=16.48973139 batch_p50_ms=16.478463 batch_p99_ms=18.355631 mode=stream-pipeline

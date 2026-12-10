@@ -1,0 +1,160 @@
+{
+  "preprocess": "RGB 640x640 letterbox, Pillow bilinear resize, pad RGB 114",
+  "purpose": "held-out detection agreement, without ground-truth labels",
+  "inputs": [
+    {
+      "file": "000.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/frankfurt_000000_000576_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "665ed5e09a0b8708b7aa01897194b4fe7a59fc299298a4f0b06a52634edbde10",
+      "tensor_sha256": "ae76eece6de83cb53624cd5e6ff668930201a42baad4e3493b813cd022507603"
+    },
+    {
+      "file": "001.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/frankfurt_000000_001016_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "3d8d053391a10cbf49f35b3c731bf4afb025b9d6771191af6c5aaa0e0b57a283",
+      "tensor_sha256": "a9587923d2611d64840d23eca6deefef6d51121afd1f3051482e66decf4a63c1"
+    },
+    {
+      "file": "002.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/frankfurt_000000_001236_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "8fa51522e8b5efc5cc575dc29a2a71a9d87ebf873df4d6279c2c25f97a4d2892",
+      "tensor_sha256": "42c5f1f70ebc55f47275df04a472f37f56d20c8a389b9b126864fdc84ec76f06"
+    },
+    {
+      "file": "003.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/lindau_000001_000019_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "bb3d30bd8f6bcda1454800a86c4b9fcc91789cfcb71a5d0220e36c37972c4cae",
+      "tensor_sha256": "cdd3e2c21c34b781c91fba43edfc57e086bd9098e7b52d2a01a45c7b2786e869"
+    },
+    {
+      "file": "004.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/lindau_000002_000019_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "a830488ab1a57c7ba63336c368e0c98acb26874eef7e06ac18e00a148ab17d80",
+      "tensor_sha256": "68793437f3d0b6a81ba87b0cc207e4597a8c763b9cbfe2f7d89c3baa327ef606"
+    },
+    {
+      "file": "005.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/lindau_000003_000019_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "4abf15104208de432ca7046754782fbc14fbbe85620df5abaa155cf36c00d068",
+      "tensor_sha256": "dfdcb9a9ec7262bdcabb134b43eba9e24a6048f75b63d6d87c1e309b77df7a8b"
+    },
+    {
+      "file": "006.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/lindau_000035_000019_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "0cf6eb20a3a1523c9d62a308aa8e3516a7ae667c14ac06fe66e65878daff48ab",
+      "tensor_sha256": "9a307a8c1ef248141de37ed16369d6e8d062cdfe6895aa15fbad4e9d9ddccd1b"
+    },
+    {
+      "file": "007.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/munster_000001_000019_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "fb1c1ac95bd3f521e218df215160dc562bb90b22bcafaac07e73983b3af5bdd3",
+      "tensor_sha256": "1e5d62e5792f6226b478b521e03ac49a915b9a5caea97f07050eeeab3dca059c"
+    },
+    {
+      "file": "008.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/munster_000003_000019_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "6276006dd31c954e0de1fb6f4bdc69140640843505bc228c24c768fa4d8f582d",
+      "tensor_sha256": "4efbf577e5ba48b73425e229843dfd6e72e2accf777c68e2ca58d22dfd58314f"
+    },
+    {
+      "file": "009.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/cityscapes_10/munster_000004_000019_leftImg8bit.png",
+      "group": "cityscapes_10",
+      "source_sha256": "44b4bed772780c154f1b65c39644d7f68f6e454010516d6679c40c6c09ffa0ed",
+      "tensor_sha256": "f24d2b6818c6629fe9795c385056f0543cc8784e980fc4837777be85fac98046"
+    },
+    {
+      "file": "010.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/000000297147.jpg",
+      "group": "imagenet_10",
+      "source_sha256": "f92aec9e439cc02e54f0ddb7bf7acac4a77675f19bbe476033bfa72f7e5dd689",
+      "tensor_sha256": "4f3089db750be2ab3a61d6f88ec5f1d51a15640f97bd337967a7188c26e94bae"
+    },
+    {
+      "file": "011.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/000000297830.jpg",
+      "group": "imagenet_10",
+      "source_sha256": "9ffed0dd2b422514ab7482d95273cbe5b993e2c032538702b631267204627b9b",
+      "tensor_sha256": "e633fc27a013bc84d8a5e2c1844777eed039079da68bfb92ce4002f3e805da1d"
+    },
+    {
+      "file": "012.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/1.jpg",
+      "group": "imagenet_10",
+      "source_sha256": "a8c95522e213a3f4cd3508e109be29e2ac9c622331adec4b59141b83ba27cbef",
+      "tensor_sha256": "ef74131277e64fd2a23555e2fd58c93f6d297765bee7e73f1d1fee0fdedca244"
+    },
+    {
+      "file": "013.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/ILSVRC2012_val_00000001.JPEG",
+      "group": "imagenet_10",
+      "source_sha256": "e31b2caf5d202426e9918522a38b81e473c5cdc31086e6d640c89f594d1c32f9",
+      "tensor_sha256": "b17ed920c487091b46e3c4bb25f77331448bf56292adb41f6fbf37e5ff0d5050"
+    },
+    {
+      "file": "014.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/ILSVRC2012_val_00000002.JPEG",
+      "group": "imagenet_10",
+      "source_sha256": "8c765c2ed1563774e8d778e10787de2b548c2c217c938b35f9c5a68f035efced",
+      "tensor_sha256": "2a071e6da90573408755519c53c693fc8c4ec02d99282bd8146c94ef8965b4b5"
+    },
+    {
+      "file": "015.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/ILSVRC2012_val_00000003.JPEG",
+      "group": "imagenet_10",
+      "source_sha256": "5c4cb0feea216245694b4b3cbea22439478988483f2ca2a1b4c43b22131e8289",
+      "tensor_sha256": "584963d9b80017fb0c20025c8d7df886b0260b35d0e0c0dee92fa61fcc35809a"
+    },
+    {
+      "file": "016.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/ILSVRC2012_val_00000004.JPEG",
+      "group": "imagenet_10",
+      "source_sha256": "3f8e0ffd4fbfba751cca6c774e877366b9ff6e3e580c0078ff1f345d4c4ecffb",
+      "tensor_sha256": "d32e19bf59cc5973ad8c9bce65daf2b3dd4d35f6f014d27287356fe0154750eb"
+    },
+    {
+      "file": "017.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/ILSVRC2012_val_00000005.JPEG",
+      "group": "imagenet_10",
+      "source_sha256": "49dcb3a26f024566150937b922a1bf6523d070cf42835dbbf9930c8e9c7824ea",
+      "tensor_sha256": "505e859f55fd618f2c1aa5a7cc9ec15237aa1579fc92a73752a66a6a35986a6e"
+    },
+    {
+      "file": "018.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/n04266014_3215.JPEG",
+      "group": "imagenet_10",
+      "source_sha256": "2a0f43f669d02d562fd237d06cdbc5cf21e55836ff4bff43be431a9b145a5857",
+      "tensor_sha256": "8eed3d888c64a55334eb8d3271229c7b398f7e0d8b516374870994f236ab43c7"
+    },
+    {
+      "file": "019.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/imagenet_10/space_shuttle_224x224.jpg",
+      "group": "imagenet_10",
+      "source_sha256": "b12f3c6c92c66cad6ff32031fdc094b96977fd64f8f8c9b4f1ff2d9df024ea65",
+      "tensor_sha256": "21c9128e48142457e2c3279e08390c4b90211bbd91a392b723cd7bfc0f6ab7f1"
+    },
+    {
+      "file": "020.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/yolov3_darknet/model/horses_416x416.jpg",
+      "group": "detection_examples",
+      "source_sha256": "8292b5904a8720dedf37ebc436b5e1b33a54cc3888df4554396affe40683a51f",
+      "tensor_sha256": "c6016edc239e9ef8b8049e2a424ff5c6bd5ef5589b313b9acebc0adeed7e2e19"
+    },
+    {
+      "file": "021.bin",
+      "source": "awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/yolox/model/bus.jpg",
+      "group": "detection_examples",
+      "source_sha256": "ba6e6e666739b7683374ffc65d7425ab6140831c544209c69a587594da0e197c",
+      "tensor_sha256": "f102ca4b269f1055826a0f67134a0ba6de8643e925dc19541a2f05a326c49cd0"
+    }
+  ]
+}

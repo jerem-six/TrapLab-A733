@@ -1,0 +1,28 @@
+{
+  "strict": {
+    "minimum_iou_threshold": 0.99,
+    "maximum_confidence_delta_threshold": 0.005,
+    "matched": 0,
+    "stock_only": 357,
+    "optimized_only": 375,
+    "images_passing": 12,
+    "matched_iou_min": null,
+    "matched_iou_median": null,
+    "matched_absolute_delta_median": null,
+    "matched_absolute_delta_max": null,
+    "matched_signed_delta_mean": null
+  },
+  "relaxed": {
+    "minimum_iou_threshold": 0.5,
+    "maximum_confidence_delta_threshold": 0.25,
+    "matched": 318,
+    "stock_only": 39,
+    "optimized_only": 57,
+    "images_passing": 50,
+    "matched_iou_min": 0.5969823369455357,
+    "matched_iou_median": 0.8717551877672842,
+    "matched_absolute_delta_median": 0.04020535950000004,
+    "matched_absolute_delta_max": 0.247552514,
+    "matched_signed_delta_mean": -0.0022766930062893096
+  }
+}

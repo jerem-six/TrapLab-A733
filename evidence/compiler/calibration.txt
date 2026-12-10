@@ -1,0 +1,13 @@
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/dog.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/dog_ori.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000001569.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000000081.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000002849.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000004139.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000005933.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000006338.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000500390.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000376972.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000366396.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000363483.jpg
+/workspace/awnpu_model_zoo-v0.9.0-20260116-83a67d4b/examples/dataset/coco_12/COCO_train2014_000000361332.jpg

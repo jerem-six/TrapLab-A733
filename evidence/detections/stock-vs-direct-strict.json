@@ -1,0 +1,712 @@
+{
+  "pass": false,
+  "images": 88,
+  "min_iou": 0.99,
+  "max_confidence_delta": 0.005,
+  "results": {
+    "000-detections.tsv": {
+      "reference": 9,
+      "candidate": 9,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "001-detections.tsv": {
+      "reference": 9,
+      "candidate": 9,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "002-detections.tsv": {
+      "reference": 9,
+      "candidate": 9,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "003-detections.tsv": {
+      "reference": 9,
+      "candidate": 9,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "004-detections.tsv": {
+      "reference": 10,
+      "candidate": 10,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "005-detections.tsv": {
+      "reference": 9,
+      "candidate": 10,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "006-detections.tsv": {
+      "reference": 8,
+      "candidate": 10,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "007-detections.tsv": {
+      "reference": 9,
+      "candidate": 10,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "008-detections.tsv": {
+      "reference": 9,
+      "candidate": 8,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "009-detections.tsv": {
+      "reference": 10,
+      "candidate": 10,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "010-detections.tsv": {
+      "reference": 10,
+      "candidate": 9,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "011-detections.tsv": {
+      "reference": 10,
+      "candidate": 9,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "012-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "013-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "014-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "015-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "016-detections.tsv": {
+      "reference": 4,
+      "candidate": 5,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "017-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "018-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "019-detections.tsv": {
+      "reference": 4,
+      "candidate": 5,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "020-detections.tsv": {
+      "reference": 3,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "021-detections.tsv": {
+      "reference": 3,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "022-detections.tsv": {
+      "reference": 3,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "023-detections.tsv": {
+      "reference": 3,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "024-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "025-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "026-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "027-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "028-detections.tsv": {
+      "reference": 2,
+      "candidate": 5,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "029-detections.tsv": {
+      "reference": 2,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "030-detections.tsv": {
+      "reference": 3,
+      "candidate": 5,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "031-detections.tsv": {
+      "reference": 2,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "032-detections.tsv": {
+      "reference": 11,
+      "candidate": 14,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "033-detections.tsv": {
+      "reference": 11,
+      "candidate": 13,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "034-detections.tsv": {
+      "reference": 11,
+      "candidate": 14,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "035-detections.tsv": {
+      "reference": 11,
+      "candidate": 14,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "036-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "037-detections.tsv": {
+      "reference": 4,
+      "candidate": 5,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "038-detections.tsv": {
+      "reference": 4,
+      "candidate": 5,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "039-detections.tsv": {
+      "reference": 5,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "040-detections.tsv": {
+      "reference": 3,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "041-detections.tsv": {
+      "reference": 3,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "042-detections.tsv": {
+      "reference": 3,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "043-detections.tsv": {
+      "reference": 3,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "044-detections.tsv": {
+      "reference": 2,
+      "candidate": 2,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "045-detections.tsv": {
+      "reference": 2,
+      "candidate": 2,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "046-detections.tsv": {
+      "reference": 2,
+      "candidate": 2,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "047-detections.tsv": {
+      "reference": 2,
+      "candidate": 2,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "048-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "049-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "050-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "051-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "052-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "053-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "054-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "055-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "056-detections.tsv": {
+      "reference": 3,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "057-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "058-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "059-detections.tsv": {
+      "reference": 3,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "060-detections.tsv": {
+      "reference": 1,
+      "candidate": 1,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "061-detections.tsv": {
+      "reference": 1,
+      "candidate": 1,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "062-detections.tsv": {
+      "reference": 1,
+      "candidate": 1,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "063-detections.tsv": {
+      "reference": 1,
+      "candidate": 1,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "064-detections.tsv": {
+      "reference": 2,
+      "candidate": 2,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "065-detections.tsv": {
+      "reference": 2,
+      "candidate": 2,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "066-detections.tsv": {
+      "reference": 2,
+      "candidate": 2,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "067-detections.tsv": {
+      "reference": 2,
+      "candidate": 2,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "068-detections.tsv": {
+      "reference": 3,
+      "candidate": 1,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "069-detections.tsv": {
+      "reference": 2,
+      "candidate": 1,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "070-detections.tsv": {
+      "reference": 2,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "071-detections.tsv": {
+      "reference": 2,
+      "candidate": 3,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "072-detections.tsv": {
+      "reference": 8,
+      "candidate": 5,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "073-detections.tsv": {
+      "reference": 5,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "074-detections.tsv": {
+      "reference": 8,
+      "candidate": 6,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "075-detections.tsv": {
+      "reference": 8,
+      "candidate": 6,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "076-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "077-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "078-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "079-detections.tsv": {
+      "reference": 0,
+      "candidate": 0,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": true
+    },
+    "080-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "081-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "082-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "083-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "084-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "085-detections.tsv": {
+      "reference": 4,
+      "candidate": 5,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "086-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    },
+    "087-detections.tsv": {
+      "reference": 4,
+      "candidate": 4,
+      "matched": 0,
+      "minimum_iou": null,
+      "max_confidence_error": null,
+      "pass": false
+    }
+  }
+}
