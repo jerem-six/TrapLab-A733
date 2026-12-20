@@ -1,4 +1,33 @@
-# TrapLab V35 A733 benchmark
+# TrapLab A733 benchmarks
+
+## New: TRiX-72 sustained JPEG-to-JPEG benchmark (Zero 3W, tuned configuration)
+
+**72.5552333 FPS over 24,000 frames (330.78248 s)** on an Orange Pi Zero 3W (Allwinner A733, 12 GB), using **TrapLab-Vision640-S-A733** (640 × 640, 80-class UINT8 planar RGB). This is a separately qualified **full in-memory JPEG-to-JPEG** workload: decode, resize and fused ARM NEON planar preprocessing, fresh NPU inference, detection decoding/NMS, box rendering and JPEG quality-95 encoding. **It is not the same workload or operating point as V35 below.** No camera capture, network transfer, or display output is included.
+
+| TRiX-72 metric | Measured result |
+| --- | ---: |
+| Sustained full JPEG-to-JPEG throughput | **72.5552333 FPS** |
+| Timed frames / wall time | **24,000 / 330.78248 s** |
+| P50 / P99 completion interval | **13.903859 / 15.631378 ms** |
+| Total JPEG output bytes | 3,028,392,000 |
+| Original reference RGB tensors | 32/32 exact |
+| Fused planar input equivalence | 32/32 exact |
+| Detection TSV reference comparison | 32/32 exact |
+| Timed detection comparisons | All passed |
+| NPU thermal peak (sampled) | 68.971 °C |
+| NPU frequency / rail throughout telemetry | 1188 MHz / 900 mV |
+
+**Operating point:** one A733 NPU core at 1188 MHz, manually verified 900 mV rail; NSI 900 MHz via PLL-DE 1800 MHz → PLL-DE-3X, MBUS 600 MHz, DRAM 510 MHz, NPU read/write QoS 3/3, HPR disabled, active 80 mm fan cooling. The experiment uses a one-shot device tree with DE0 disabled, not the default board configuration. The runner reported VIPLite userspace software version 2.0.3.2-AW-2024-08-30; do not confuse that string with the loaded kernel-module source version.
+
+For context, a prior stock-clock **full JPEG-to-JPEG** reference measured 57.978 FPS on the same board/model family. Against that separate pipeline reference, sustained TRiX-72 throughput is **25.14% higher**; it is **not** a comparison with the V35 tensor-stream benchmark below. The fused runner also completed three later 960-frame bursts and ten 960-frame load/30-second-idle cycles, each over 72 FPS, with no reported correctness or thermal-guard failures. Those are supplemental tests, not a 20-hour inference endurance claim.
+
+**Scope and limitations:** The 24,000-frame endurance qualification passed with exact per-fixture and per-frame detection checks and 1,610 telemetry samples. P50/P99 are **successive frame-completion intervals**, not independent request latency. An earlier endurance attempt was terminated by the 75 °C thermal guard while a paper obstructed the fan; the successful repeat used restored airflow without relaxing the guard. The experimental frequencies/voltage are not vendor-default operating conditions. Results do not establish long-term reliability, real-camera FPS, or accuracy against labeled ground truth.
+
+**Sealed local evidence:** `TRiX-72-v1.0.0.tar.gz` (8,351,737 bytes), SHA-256 `10f94b2cce4d197edd4fcbe5cbd47567f8d1277aa76f7002749158522d61f96e`. The archive was verified locally on the Zero 3W and after transfer to J6. **It is not published in this repository**: the model, runtime binaries, and potentially image-derived artifacts require redistribution review; see [REDISTRIBUTION.md](REDISTRIBUTION.md). The existing V35 evidence and verification paths are unchanged.
+
+---
+
+## Earlier benchmark: V35 tensor-stream inference
 
 On one Orange Pi Zero 3W at 1008 MHz, the stock Radxa YOLOv5s NBG sustained **46.38 FPS** and the TrapLab V35 recompile sustained **60.57 FPS**. Both ran batch-one 640 × 640 streaming inference with the same runner and the same 88 prepared RGB tensors. Throughput increased **30.6%**. The two NBG binaries differ, and accuracy equivalence remains unverified.
 
